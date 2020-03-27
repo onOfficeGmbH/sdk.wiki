@@ -3,6 +3,7 @@
 **Bold** items work in the current implementation.
 
 * **fetch a HTTP response by sending a HTTP request**
+* **requests can be sent in bulk. The response of each request can be fetched individually.**
 
 ## Result
 * **result is being converted into an array before returning it**
