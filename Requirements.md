@@ -1,0 +1,17 @@
+# Requirements
+
+**Bold** items work in the current implementation.
+
+* **fetch a HTTP response by sending a HTTP request**
+
+## Result
+* **result is being converted into an array before returning it**
+* result can be converted in a user-defined way before returning it
+
+## HTTP
+* **HTTP requests are performed using a built-in library**
+* HTTP library can be changed, if desired
+
+## Cache 
+* **results can be stored in a cache, if desired. Only one active cache at a time.** 
+* **cached objects have a limited lifetime**
